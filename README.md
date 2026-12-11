@@ -22,7 +22,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
----
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -147,7 +147,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 </script>
 </body>
 </html>
----
+```
 ## OUTPUT
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/7cffbe26-5d5a-4076-b994-d262403a66a7" />
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/92a0cff8-c232-4c01-8059-0b243b15632a" />
